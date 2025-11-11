@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User List</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Users</h1>
+
+      <!-- Search and add new user -->
+      <div class="actions-bar">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by username..."
+          class="search-box"
+        />
+        <button id="addBtn" class="btn add-btn">Add New User</button>
+      </div>
+
+      <!-- Add and edit form (hidden by default) -->
+      <form id="userForm" class="user-form hidden">
+        <h2 id="formTitle">Add New User</h2>
+        <input type="hidden" id="editId" />
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" required />
+        </div>
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+        </div>
+        <div class="form-actions">
+          <button type="submit" id="submitBtn" class="btn">Add User</button>
+          <button type="button" id="cancelBtn" class="btn">Cancel</button>
+        </div>
+      </form>
+
+      <!-- Users list -->
+      <ul id="usersList" class="users-list"></ul>
+    </main>
+  </body>
+</html>
